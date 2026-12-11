@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Jeldik/agregos-mcp",
+  "title": "Agregoš: české bazary",
+  "description": "Search Czech classifieds from multiple bazaars at once. No account or API key.",
+  "version": "1.0.0",
+  "websiteUrl": "https://agregos.cz/pro-agenty",
+  "repository": { "url": "https://github.com/Jeldik/agregos-mcp", "source": "github" },
+  "remotes": [{ "type": "streamable-http", "url": "https://agregos.cz/mcp" }]
+}
