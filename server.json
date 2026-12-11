@@ -3,8 +3,26 @@
   "name": "io.github.Jeldik/agregos-mcp",
   "title": "Agregoš: české bazary",
   "description": "Search Czech classifieds from multiple bazaars at once. No account or API key.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://agregos.cz/pro-agenty",
-  "repository": { "url": "https://github.com/Jeldik/agregos-mcp", "source": "github" },
-  "remotes": [{ "type": "streamable-http", "url": "https://agregos.cz/mcp" }]
+  "repository": {
+    "url": "https://github.com/Jeldik/agregos-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agregos.cz/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/Jeldik/agregos-mcp/main/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ],
+      "theme": "light"
+    }
+  ]
 }
